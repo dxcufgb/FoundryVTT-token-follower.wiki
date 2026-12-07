@@ -19,6 +19,6 @@ Lets a token follow another token.
 
 ## Across scenes
 
-If the leader goes to another scene (teleport region, Stairways, ...), the follower is moved there too and the view of its owners who were looking at the old scene follows. Only a GM can switch other users' view this way.
+If the leader goes to another scene (teleport region, Stairways, ...), the follower is moved there too and the view of its player owners who were looking at the old scene follows. Only a GM can switch other users' view this way.
 
 Moving a follower to another scene needs a GM to be logged in.
