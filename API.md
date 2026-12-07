@@ -10,7 +10,7 @@ api.getFollowers(leaderDoc);              // array of the TokenDocuments on lead
 ```
 
 - All three take **TokenDocuments** (`token.document`), not canvas tokens.
-- `follow` uses the same rules as the follow key: a player can only follow a friendly token they can currently see on their canvas; a GM can follow any token. A token can't follow its own follower. If a rule blocks it, the user gets a notification and nothing changes. Both tokens must be on the same scene.
+- `follow` uses the same rules as the follow key: a player can only follow a friendly token they can currently see on their canvas; a GM can follow any token. A token can't follow its own follower. If a rule blocks it, the user gets a notification and nothing changes. The dialog only offers tokens on the viewed scene, and the API does not check the scene itself, so pass two tokens on the same scene.
 - `follow` and `stop` only change a follower token the calling user owns (a GM owns every token). Otherwise the user gets a notification and nothing is written.
 - `follow` and `stop` show the same "is now following" / "stopped following" notifications as the key. After `follow`, the module keeps moving the follower by itself, as described in [Following a Token](Following-a-Token).
 - The module calls no hooks of its own. A follow starting or stopping is an `updateToken` change to the flag below.
